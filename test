@@ -1,0 +1,88 @@
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Întreabă-l pe Moșu'</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.card{
+    background:white;
+    width:90%;
+    max-width:500px;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+p{
+    text-align:center;
+    color:#666;
+}
+
+textarea{
+    width:100%;
+    height:150px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    padding:15px;
+    font-size:16px;
+    resize:none;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    margin-top:15px;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    background:#667eea;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+}
+button:hover{
+    opacity:0.9;
+}
+.footer{
+    margin-top:15px;
+    text-align:center;
+    color:#999;
+    font-size:14px;
+}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>📩 Întreabă-l pe Moșu'</h1>
+<p>Lasă-mi o întrebare și îți voi răspunde cât de repede pot.</p>
+<form action="https://formsubmit.co/EMAILUL_TAU" method="POST">
+<input type="hidden" name="_subject" value="Ai primit o nouă întrebare!">
+<textarea
+name="Întrebare"
+placeholder="Scrie aici întrebarea ta..."
+required>
+</textarea>
+<button type="submit">
+Trimite întrebarea
+</button>
+</form>
+<div class="footer">
+Poți întreba orice.
+</div>
+</div>
+</body>
+</html>
